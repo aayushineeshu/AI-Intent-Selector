@@ -26,7 +26,7 @@ const IntentCard: React.FC<IntentCardProps> = ({
   onToggleSelect,
   onToggleExpand,
 }) => {
-  const exampleExpressions = intent.trainingData.expressions.slice(0, 1); // Always show 1 expression
+  const exampleExpressions = intent.trainingData.expressions.slice(0, 1);
 
   return (
     <Card className={`intent-card ${isSelected ? "selected" : ""}`}>
