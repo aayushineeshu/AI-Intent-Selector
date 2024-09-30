@@ -36,6 +36,7 @@ const IntentCard: React.FC<IntentCardProps> = ({
             display: "flex",
             justifyContent: "space-between",
             alignItems: "center",
+            color: "#2E8B57"
           }}
         >
           <div style={{ display: "flex", alignItems: "center" }}>
