@@ -36,7 +36,6 @@ const IntentCard: React.FC<IntentCardProps> = ({
             display: "flex",
             justifyContent: "space-between",
             alignItems: "center",
-            padding: "5px",
           }}
         >
           <div style={{ display: "flex", alignItems: "center" }}>
@@ -45,7 +44,7 @@ const IntentCard: React.FC<IntentCardProps> = ({
               onChange={() => onToggleSelect(intent.id)}
             />
             <Typography variant="h5" component="div">
-              {intent.name}
+              Intent: {intent.name}
             </Typography>
           </div>
           <IconButton onClick={onToggleExpand} data-testid="expand-icon">
@@ -53,21 +52,19 @@ const IntentCard: React.FC<IntentCardProps> = ({
           </IconButton>
         </div>
 
-        {/* Show one example expression without collapse */}
         <div>
           <Typography variant="body2" color="text.secondary">
             {exampleExpressions[0]?.text}
           </Typography>
         </div>
 
-        {/* Collapse for additional details */}
         <Collapse in={isExpanded} timeout="auto" unmountOnExit>
           <div>
             <Typography variant="body2" color="text.secondary">
               {intent.description}
             </Typography>
             <div>
-              <strong>Additional Example Expressions:</strong>
+              <strong>- Training Expressions:</strong>
               <ul>
                 {intent.trainingData.expressions.slice(1).map((expression) => (
                   <li key={expression.id}>{expression.text}</li>
@@ -75,7 +72,7 @@ const IntentCard: React.FC<IntentCardProps> = ({
               </ul>
             </div>
             <div>
-              <strong>Reply:</strong>
+              <strong>- Reply:</strong>
               <Typography variant="body1">{intent.reply.text}</Typography>
             </div>
           </div>
