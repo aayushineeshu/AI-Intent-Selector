@@ -1,0 +1,148 @@
+.select-all-sticky-container {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  padding: 10px;
+  margin-bottom: 20px;
+}
+
+.intent-list-container {
+  background-color: #333;
+  padding: 20px;
+  border-radius: 10px;
+  max-height: 70vh;
+  overflow-y: auto;
+  min-height: 300px;
+}
+
+.intent-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-start;
+  border: 1px solid #ccc;
+  margin-bottom: 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: height 0.3s ease, background-color 0.3s ease;
+  background-color: #fff;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+}
+
+.intent-card .MuiCollapse-root {
+  transition: max-height 0.3s ease;
+}
+
+.intent-card .MuiCollapse-wrapperInner {
+  padding: 0 16px 16px 16px;
+}
+
+.intent-card.selected {
+  background-color: #e7f3ff;
+  border-color: #007bff;
+}
+
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.list-view .intent-card {
+  margin-bottom: 10px;
+}
+
+.grid-view {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 20px;
+  min-height: 300px;
+}
+
+.grid-view .intent-card {
+  height: 100%;
+}
+
+.card-content {
+  width: -webkit-fill-available;
+}
+
+.wizard-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+  background-color: #fff;
+  border-radius: 10px;
+  box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.wizard-header h2 {
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.wizard-progress {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.wizard-progress p {
+  font-size: 16px;
+  margin: 0;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 8px;
+  background-color: #f1f1f1;
+  border-radius: 4px;
+  margin-left: 10px;
+}
+
+.progress-bar-fill {
+  height: 100%;
+  background-color: #007bff;
+  border-radius: 4px;
+  transition: width 0.3s ease;
+}
+
+.wizard-controls {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+
+.prev-button,
+.next-button {
+  padding: 10px 20px;
+  font-size: 16px;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.prev-button {
+  background-color: #ccc;
+}
+
+.next-button {
+  background-color: #007bff;
+  color: white;
+}
+
+.next-button:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
+
+.controls-sticky-container {
+  position: sticky;
+  bottom: 0;
+  background-color: white;
+  z-index: 1000;
+  padding: 10px;
+  border-top: 1px solid #ddd;
+  margin-bottom: 0;
+}
